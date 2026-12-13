@@ -3,7 +3,7 @@
 本專案完成十類垃圾影像的資料整理、兩種分類模型訓練，以及受控遮蔽評估。研究以同一張影像的原圖與遮蔽版本進行配對比較，分析物件可見比例及遮蔽方向如何影響 HOG＋Linear SVM 與 ResNet-18 的分類表現。儲存庫收錄研究程式、資料切分清單、人工審查後的物件遮罩、逐筆預測與結果圖表。
 
 ## 專題貢獻者
-
+- [@RONG0130](https://github.com/RONG0130)
 - [@Garry1108](https://github.com/Garry1108)
 - [@ChenYi-elian](https://github.com/ChenYi-elian)
 
