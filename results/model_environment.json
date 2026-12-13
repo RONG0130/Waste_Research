@@ -1,0 +1,9 @@
+{
+  "python": "3.11.9",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "sklearn": "1.9.1",
+  "device": "cpu",
+  "gpu": null,
+  "seed": 42
+}

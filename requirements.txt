@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+Pillow
+ImageHash
+kagglehub
+tqdm
+scikit-learn>=1.4
+scikit-image
+joblib
+opencv-python
+torch>=2.4
+torchvision
+gradio

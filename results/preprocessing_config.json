@@ -1,0 +1,33 @@
+{
+  "dataset": "sumn2u/garbage-classification-v2/versions/8",
+  "seed": 42,
+  "phash_threshold": 4,
+  "classes": [
+    "battery",
+    "biological",
+    "cardboard",
+    "clothes",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "shoes",
+    "trash"
+  ],
+  "target_split": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "actual_counts": {
+    "train": 13834,
+    "test": 2964,
+    "val": 2964
+  },
+  "inventory_count": 19762,
+  "valid_count": 19762,
+  "python": "3.11.9",
+  "sklearn": "1.9.1",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2"
+}

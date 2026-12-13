@@ -1,0 +1,15 @@
+label,status,0
+battery,approved,49
+battery,rejected,1
+biological,approved,44
+biological,rejected,6
+cardboard,approved,50
+clothes,approved,50
+glass,approved,50
+metal,approved,48
+metal,rejected,2
+paper,approved,47
+paper,rejected,3
+plastic,approved,50
+shoes,approved,50
+trash,approved,50
