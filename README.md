@@ -2,6 +2,11 @@
 
 本專案完成十類垃圾影像的資料整理、兩種分類模型訓練，以及受控遮蔽評估。研究以同一張影像的原圖與遮蔽版本進行配對比較，分析物件可見比例及遮蔽方向如何影響 HOG＋Linear SVM 與 ResNet-18 的分類表現。儲存庫收錄研究程式、資料切分清單、人工審查後的物件遮罩、逐筆預測與結果圖表。
 
+## 專題貢獻者
+
+- [@Garry1108](https://github.com/Garry1108)
+- [@ChenYi-elian](https://github.com/ChenYi-elian)
+
 ## 研究資料與實驗設計
 
 - 使用 [Kaggle Garbage Classification V2（第 8 版）](https://www.kaggle.com/datasets/sumn2u/garbage-classification-v2/versions/8)，共 19,762 張有效影像。訓練、驗證與測試集分別為 13,834、2,964 與 2,964 張。
